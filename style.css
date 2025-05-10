@@ -1,0 +1,28 @@
+@import "node_modules/ol/ol.css";
+
+html, body {
+  margin: 0;
+  height: 100%;
+}
+#map {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
+#menus {
+  position: fixed;
+  z-index: 999;
+  background-color: #fff;
+  width: 120px;
+  top: 0;
+  bottom: 0;
+  padding: 10px 5px;
+}
+#menus div {
+  cursor: pointer;
+}
+
+#menus .active {
+  color: blue;
+}
